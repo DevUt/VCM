@@ -1,0 +1,251 @@
+Farmer_ID,State,Landholding_ha,Land_Tenure,Farmer_Experience_Years,Practice,Area_Eligible_Pct,Vintage_Year,Season
+F_001,Maharashtra,0.87,Mixed,18,Alternate_Wetting_Drying,0.79,2021,Rabi
+F_002,Uttar Pradesh,0.25,Owned,12,Biochar_Application,0.9,2024,Rabi
+F_003,Karnataka,0.3,Owned,19,Biochar_Application,0.59,2023,Kharif
+F_004,Maharashtra,2.83,Owned,7,Alternate_Wetting_Drying,0.99,2021,Rabi
+F_005,Bihar,0.34,Owned,4,Alternate_Wetting_Drying,0.75,2022,Kharif
+F_006,Gujarat,1.19,Owned,24,Biochar_Application,0.75,2020,Kharif
+F_007,Maharashtra,0.41,Owned,34,Biochar_Application,0.99,2020,Rabi
+F_008,Maharashtra,1.57,Owned,29,Conservation_Tillage,0.69,2024,Kharif
+F_009,Bihar,0.7,Owned,20,Conservation_Tillage,0.7,2024,Rabi
+F_010,Madhya Pradesh,0.27,Leased,2,Conservation_Tillage,0.79,2020,Zaid
+F_011,Uttar Pradesh,0.76,Owned,34,Conservation_Tillage,0.56,2021,Rabi
+F_012,Tamil Nadu,0.6,Leased,16,Cover_Cropping,0.66,2020,Kharif
+F_013,Maharashtra,1.81,Owned,10,Alternate_Wetting_Drying,0.6,2021,Kharif
+F_014,Karnataka,1.19,Owned,31,Alternate_Wetting_Drying,0.55,2021,Kharif
+F_015,Madhya Pradesh,0.93,Leased,26,Alternate_Wetting_Drying,0.93,2021,Kharif
+F_016,Uttar Pradesh,1.17,Leased,26,Biochar_Application,0.79,2022,Zaid
+F_017,Rajasthan,4.48,Owned,10,Biochar_Application,0.68,2020,Kharif
+F_018,Bihar,2.47,Mixed,34,Conservation_Tillage,0.7,2024,Kharif
+F_019,Karnataka,0.5,Owned,16,Zero_Tillage,0.72,2023,Rabi
+F_020,Maharashtra,1.12,Owned,19,Cover_Cropping,0.82,2023,Kharif
+F_021,Maharashtra,2.01,Mixed,26,Alternate_Wetting_Drying,0.96,2020,Kharif
+F_022,Uttar Pradesh,1.3,Owned,23,Conservation_Tillage,0.97,2023,Kharif
+F_023,Gujarat,1.72,Leased,6,Alternate_Wetting_Drying,0.7,2024,Rabi
+F_024,Tamil Nadu,0.36,Owned,11,Zero_Tillage,0.66,2020,Rabi
+F_025,Maharashtra,1.13,Leased,13,Cover_Cropping,0.73,2023,Kharif
+F_026,Uttar Pradesh,0.75,Owned,33,Conservation_Tillage,0.78,2021,Zaid
+F_027,Madhya Pradesh,0.77,Owned,25,Conservation_Tillage,0.73,2023,Rabi
+F_028,Bihar,2.34,Owned,13,Zero_Tillage,0.83,2022,Rabi
+F_029,Bihar,0.78,Owned,25,Alternate_Wetting_Drying,0.78,2024,Kharif
+F_030,Maharashtra,1.15,Owned,26,Zero_Tillage,0.66,2020,Kharif
+F_031,Maharashtra,0.17,Owned,14,Alternate_Wetting_Drying,0.67,2021,Rabi
+F_032,Gujarat,2.68,Owned,14,Cover_Cropping,0.69,2021,Kharif
+F_033,Uttar Pradesh,1.66,Owned,31,Alternate_Wetting_Drying,0.55,2021,Rabi
+F_034,Uttar Pradesh,0.89,Owned,20,Zero_Tillage,0.58,2021,Rabi
+F_035,Madhya Pradesh,0.72,Leased,6,Cover_Cropping,0.86,2021,Kharif
+F_036,Uttar Pradesh,1.39,Leased,25,Zero_Tillage,0.69,2020,Rabi
+F_037,Bihar,1.99,Leased,21,Alternate_Wetting_Drying,0.61,2023,Zaid
+F_038,Madhya Pradesh,2.7,Owned,18,Zero_Tillage,0.78,2022,Rabi
+F_039,Uttar Pradesh,1.62,Leased,25,Zero_Tillage,0.88,2024,Kharif
+F_040,Maharashtra,0.98,Owned,31,Cover_Cropping,0.63,2023,Rabi
+F_041,Uttar Pradesh,1.79,Owned,12,Conservation_Tillage,0.91,2020,Rabi
+F_042,Karnataka,1.58,Owned,15,Biochar_Application,0.96,2020,Rabi
+F_043,Maharashtra,0.98,Leased,7,Zero_Tillage,0.8,2022,Rabi
+F_044,Uttar Pradesh,1.55,Owned,23,Zero_Tillage,0.83,2022,Rabi
+F_045,Karnataka,1.53,Owned,14,Alternate_Wetting_Drying,0.53,2021,Kharif
+F_046,Karnataka,0.89,Mixed,12,Biochar_Application,0.97,2023,Kharif
+F_047,Uttar Pradesh,0.62,Owned,24,Biochar_Application,0.7,2022,Kharif
+F_048,Uttar Pradesh,1.44,Owned,14,Conservation_Tillage,0.96,2023,Rabi
+F_049,Maharashtra,0.4,Mixed,16,Alternate_Wetting_Drying,0.79,2020,Rabi
+F_050,Bihar,0.32,Owned,15,Zero_Tillage,0.5,2024,Rabi
+F_051,Uttar Pradesh,1.16,Owned,9,Zero_Tillage,0.52,2021,Kharif
+F_052,Punjab,1.41,Leased,5,Zero_Tillage,0.84,2022,Rabi
+F_053,Maharashtra,1.16,Leased,29,Zero_Tillage,0.78,2022,Zaid
+F_054,Maharashtra,1.25,Owned,4,Conservation_Tillage,0.51,2024,Kharif
+F_055,Maharashtra,1.4,Owned,12,Alternate_Wetting_Drying,0.87,2021,Rabi
+F_056,Maharashtra,2.35,Owned,23,Conservation_Tillage,0.93,2021,Rabi
+F_057,Madhya Pradesh,1.64,Owned,5,Cover_Cropping,0.75,2021,Rabi
+F_058,Rajasthan,1.61,Owned,23,Cover_Cropping,0.73,2021,Kharif
+F_059,Bihar,1.1,Owned,25,Cover_Cropping,0.5,2020,Rabi
+F_060,Bihar,1.13,Leased,23,Conservation_Tillage,0.89,2020,Zaid
+F_061,Maharashtra,0.84,Leased,11,Zero_Tillage,0.67,2021,Rabi
+F_062,Madhya Pradesh,1.22,Owned,1,Zero_Tillage,0.94,2022,Zaid
+F_063,Rajasthan,0.38,Owned,31,Cover_Cropping,0.69,2021,Zaid
+F_064,Maharashtra,2.36,Owned,12,Alternate_Wetting_Drying,0.78,2021,Kharif
+F_065,Maharashtra,0.48,Leased,28,Cover_Cropping,0.64,2023,Rabi
+F_066,Rajasthan,1.64,Owned,7,Biochar_Application,0.58,2021,Rabi
+F_067,Rajasthan,2.17,Owned,6,Cover_Cropping,0.89,2024,Zaid
+F_068,Uttar Pradesh,1.63,Owned,27,Alternate_Wetting_Drying,0.75,2023,Kharif
+F_069,Bihar,3.6,Owned,32,Alternate_Wetting_Drying,0.77,2020,Kharif
+F_070,Uttar Pradesh,0.12,Leased,30,Biochar_Application,0.98,2021,Rabi
+F_071,Uttar Pradesh,0.65,Leased,26,Alternate_Wetting_Drying,0.98,2020,Kharif
+F_072,Uttar Pradesh,2.14,Owned,9,Cover_Cropping,0.93,2021,Rabi
+F_073,Karnataka,0.31,Leased,32,Cover_Cropping,0.59,2021,Kharif
+F_074,Uttar Pradesh,0.49,Mixed,23,Biochar_Application,0.8,2020,Zaid
+F_075,Bihar,1.34,Owned,6,Biochar_Application,0.94,2020,Rabi
+F_076,Uttar Pradesh,0.97,Owned,5,Cover_Cropping,0.69,2022,Kharif
+F_077,Uttar Pradesh,1.28,Owned,30,Alternate_Wetting_Drying,0.55,2023,Rabi
+F_078,Maharashtra,1.03,Leased,10,Alternate_Wetting_Drying,0.91,2021,Kharif
+F_079,Rajasthan,1.1,Owned,27,Cover_Cropping,0.74,2024,Rabi
+F_080,Maharashtra,0.53,Owned,5,Alternate_Wetting_Drying,0.78,2021,Rabi
+F_081,Maharashtra,1.07,Owned,10,Biochar_Application,0.99,2024,Rabi
+F_082,Uttar Pradesh,0.69,Leased,10,Alternate_Wetting_Drying,0.8,2021,Kharif
+F_083,Karnataka,0.76,Owned,10,Biochar_Application,0.71,2022,Kharif
+F_084,Bihar,1.62,Leased,23,Biochar_Application,0.68,2023,Rabi
+F_085,Bihar,0.3,Owned,32,Conservation_Tillage,0.71,2020,Rabi
+F_086,Bihar,0.1,Mixed,31,Zero_Tillage,0.56,2024,Rabi
+F_087,Maharashtra,1.54,Owned,26,Biochar_Application,0.9,2021,Kharif
+F_088,Madhya Pradesh,1.08,Owned,7,Zero_Tillage,0.92,2022,Kharif
+F_089,Bihar,2.17,Leased,33,Alternate_Wetting_Drying,0.64,2023,Rabi
+F_090,Madhya Pradesh,0.5,Mixed,19,Zero_Tillage,0.65,2023,Kharif
+F_091,Bihar,0.87,Owned,19,Zero_Tillage,0.94,2020,Kharif
+F_092,Maharashtra,1.0,Owned,24,Zero_Tillage,0.51,2024,Zaid
+F_093,Madhya Pradesh,0.58,Leased,27,Zero_Tillage,0.76,2023,Kharif
+F_094,Uttar Pradesh,0.45,Leased,33,Conservation_Tillage,0.73,2024,Rabi
+F_095,Uttar Pradesh,1.6,Owned,20,Zero_Tillage,0.85,2022,Kharif
+F_096,Maharashtra,0.27,Owned,21,Alternate_Wetting_Drying,0.58,2023,Rabi
+F_097,Uttar Pradesh,0.39,Leased,26,Biochar_Application,0.83,2022,Rabi
+F_098,Bihar,0.85,Leased,9,Conservation_Tillage,0.69,2024,Rabi
+F_099,Bihar,1.72,Leased,11,Conservation_Tillage,0.81,2024,Kharif
+F_100,Gujarat,0.61,Owned,22,Zero_Tillage,0.52,2024,Rabi
+F_101,Tamil Nadu,0.55,Owned,3,Conservation_Tillage,0.73,2022,Rabi
+F_102,Maharashtra,0.81,Mixed,11,Biochar_Application,0.76,2023,Kharif
+F_103,Uttar Pradesh,1.2,Leased,25,Zero_Tillage,0.61,2021,Kharif
+F_104,Gujarat,0.72,Leased,34,Cover_Cropping,0.57,2022,Kharif
+F_105,Maharashtra,1.87,Owned,18,Conservation_Tillage,0.59,2023,Zaid
+F_106,Maharashtra,1.92,Owned,14,Alternate_Wetting_Drying,0.67,2020,Rabi
+F_107,Madhya Pradesh,0.85,Leased,15,Zero_Tillage,0.55,2023,Rabi
+F_108,Uttar Pradesh,3.0,Owned,24,Conservation_Tillage,0.97,2020,Rabi
+F_109,Bihar,0.98,Mixed,19,Conservation_Tillage,0.7,2022,Rabi
+F_110,Tamil Nadu,1.88,Owned,1,Conservation_Tillage,0.9,2022,Rabi
+F_111,Madhya Pradesh,1.18,Leased,19,Conservation_Tillage,0.99,2022,Kharif
+F_112,Uttar Pradesh,1.16,Leased,14,Conservation_Tillage,0.54,2022,Rabi
+F_113,Uttar Pradesh,0.21,Owned,24,Cover_Cropping,0.83,2022,Kharif
+F_114,Rajasthan,0.36,Owned,30,Zero_Tillage,0.94,2022,Rabi
+F_115,Bihar,0.75,Owned,33,Biochar_Application,0.82,2022,Rabi
+F_116,Karnataka,1.91,Owned,21,Alternate_Wetting_Drying,0.71,2022,Kharif
+F_117,Maharashtra,1.19,Owned,13,Cover_Cropping,0.72,2023,Rabi
+F_118,Maharashtra,0.75,Owned,16,Biochar_Application,0.52,2022,Kharif
+F_119,Uttar Pradesh,1.42,Mixed,6,Conservation_Tillage,0.77,2023,Zaid
+F_120,Rajasthan,1.87,Owned,32,Alternate_Wetting_Drying,1.0,2024,Zaid
+F_121,Rajasthan,0.94,Owned,29,Alternate_Wetting_Drying,0.98,2024,Zaid
+F_122,Maharashtra,1.09,Owned,30,Biochar_Application,0.52,2020,Kharif
+F_123,Bihar,1.0,Owned,12,Zero_Tillage,0.85,2023,Kharif
+F_124,Uttar Pradesh,0.9,Owned,11,Cover_Cropping,0.65,2021,Kharif
+F_125,Bihar,0.5,Owned,30,Biochar_Application,0.95,2020,Kharif
+F_126,Madhya Pradesh,0.46,Leased,19,Cover_Cropping,0.52,2023,Kharif
+F_127,Uttar Pradesh,1.42,Owned,24,Alternate_Wetting_Drying,0.97,2020,Kharif
+F_128,Bihar,1.89,Mixed,17,Conservation_Tillage,0.92,2024,Zaid
+F_129,Bihar,0.75,Owned,16,Alternate_Wetting_Drying,0.56,2023,Kharif
+F_130,Rajasthan,0.74,Owned,22,Biochar_Application,0.53,2024,Kharif
+F_131,Bihar,0.16,Leased,28,Cover_Cropping,0.92,2023,Rabi
+F_132,Tamil Nadu,0.13,Leased,12,Zero_Tillage,0.58,2024,Rabi
+F_133,Rajasthan,2.21,Owned,28,Cover_Cropping,0.77,2020,Rabi
+F_134,Uttar Pradesh,0.52,Owned,9,Zero_Tillage,0.96,2024,Rabi
+F_135,Rajasthan,3.76,Owned,14,Conservation_Tillage,0.78,2020,Rabi
+F_136,Bihar,0.6,Owned,32,Biochar_Application,0.7,2021,Rabi
+F_137,Gujarat,0.22,Owned,33,Alternate_Wetting_Drying,0.72,2020,Rabi
+F_138,Madhya Pradesh,1.0,Owned,32,Cover_Cropping,0.53,2022,Rabi
+F_139,Maharashtra,1.58,Owned,11,Biochar_Application,0.98,2023,Kharif
+F_140,Bihar,1.47,Owned,29,Alternate_Wetting_Drying,0.66,2021,Kharif
+F_141,Madhya Pradesh,1.69,Mixed,32,Alternate_Wetting_Drying,0.59,2024,Rabi
+F_142,Madhya Pradesh,0.42,Leased,34,Cover_Cropping,0.64,2023,Kharif
+F_143,Tamil Nadu,2.18,Owned,1,Alternate_Wetting_Drying,0.98,2023,Rabi
+F_144,Rajasthan,2.26,Owned,26,Biochar_Application,0.55,2024,Kharif
+F_145,Madhya Pradesh,2.32,Owned,34,Zero_Tillage,0.93,2022,Kharif
+F_146,Uttar Pradesh,1.12,Owned,26,Conservation_Tillage,0.85,2021,Kharif
+F_147,Uttar Pradesh,0.71,Leased,8,Alternate_Wetting_Drying,0.92,2024,Rabi
+F_148,Madhya Pradesh,0.66,Leased,26,Cover_Cropping,0.99,2022,Kharif
+F_149,Uttar Pradesh,0.22,Mixed,4,Zero_Tillage,0.92,2023,Rabi
+F_150,Bihar,0.61,Mixed,17,Alternate_Wetting_Drying,0.97,2021,Rabi
+F_151,Karnataka,0.1,Mixed,22,Biochar_Application,0.56,2021,Kharif
+F_152,Tamil Nadu,0.19,Mixed,16,Alternate_Wetting_Drying,0.9,2020,Rabi
+F_153,Bihar,1.11,Owned,24,Zero_Tillage,0.77,2021,Kharif
+F_154,Rajasthan,0.77,Owned,9,Cover_Cropping,0.77,2020,Kharif
+F_155,Bihar,1.08,Owned,21,Zero_Tillage,0.95,2023,Rabi
+F_156,Maharashtra,1.5,Owned,22,Alternate_Wetting_Drying,0.99,2020,Zaid
+F_157,Uttar Pradesh,1.22,Owned,22,Cover_Cropping,0.85,2023,Kharif
+F_158,Maharashtra,1.15,Leased,10,Cover_Cropping,0.74,2024,Rabi
+F_159,Maharashtra,0.88,Owned,11,Biochar_Application,0.73,2023,Kharif
+F_160,Maharashtra,0.51,Owned,9,Biochar_Application,0.69,2022,Rabi
+F_161,Bihar,0.32,Owned,16,Conservation_Tillage,0.68,2020,Rabi
+F_162,Tamil Nadu,0.62,Owned,20,Zero_Tillage,0.7,2024,Rabi
+F_163,Uttar Pradesh,0.89,Owned,13,Alternate_Wetting_Drying,0.54,2020,Rabi
+F_164,Bihar,0.97,Leased,14,Zero_Tillage,0.54,2023,Kharif
+F_165,Rajasthan,1.69,Owned,10,Zero_Tillage,0.89,2023,Rabi
+F_166,Uttar Pradesh,0.83,Leased,8,Alternate_Wetting_Drying,0.72,2020,Rabi
+F_167,Karnataka,1.36,Owned,23,Cover_Cropping,0.97,2023,Rabi
+F_168,Karnataka,0.25,Owned,28,Conservation_Tillage,0.81,2020,Kharif
+F_169,Uttar Pradesh,1.12,Owned,10,Biochar_Application,0.52,2021,Kharif
+F_170,Gujarat,1.07,Leased,30,Biochar_Application,0.58,2024,Kharif
+F_171,Uttar Pradesh,2.18,Leased,20,Biochar_Application,0.6,2024,Kharif
+F_172,Madhya Pradesh,0.77,Owned,6,Zero_Tillage,0.99,2021,Kharif
+F_173,Uttar Pradesh,0.75,Mixed,13,Conservation_Tillage,0.61,2024,Kharif
+F_174,Tamil Nadu,1.51,Owned,1,Conservation_Tillage,0.76,2024,Rabi
+F_175,Bihar,0.34,Leased,2,Zero_Tillage,0.97,2023,Kharif
+F_176,Bihar,1.1,Owned,12,Cover_Cropping,0.99,2020,Rabi
+F_177,Uttar Pradesh,0.32,Owned,16,Conservation_Tillage,0.62,2021,Rabi
+F_178,Gujarat,2.81,Leased,28,Cover_Cropping,0.52,2023,Rabi
+F_179,Tamil Nadu,0.67,Owned,5,Conservation_Tillage,0.58,2024,Rabi
+F_180,Maharashtra,0.3,Owned,29,Conservation_Tillage,0.53,2024,Rabi
+F_181,Tamil Nadu,0.62,Owned,8,Cover_Cropping,0.6,2022,Rabi
+F_182,Tamil Nadu,1.11,Owned,5,Zero_Tillage,0.78,2021,Zaid
+F_183,Madhya Pradesh,1.33,Leased,24,Alternate_Wetting_Drying,0.96,2024,Rabi
+F_184,Uttar Pradesh,2.1,Leased,27,Alternate_Wetting_Drying,0.77,2021,Rabi
+F_185,Maharashtra,0.56,Leased,21,Cover_Cropping,0.81,2021,Rabi
+F_186,Maharashtra,1.56,Owned,4,Cover_Cropping,0.6,2024,Rabi
+F_187,Uttar Pradesh,0.19,Owned,4,Cover_Cropping,0.9,2022,Kharif
+F_188,Bihar,0.39,Owned,14,Zero_Tillage,0.81,2021,Rabi
+F_189,Maharashtra,0.26,Owned,16,Alternate_Wetting_Drying,0.93,2020,Rabi
+F_190,Uttar Pradesh,0.48,Owned,34,Biochar_Application,0.97,2022,Zaid
+F_191,Tamil Nadu,1.51,Mixed,10,Zero_Tillage,0.67,2024,Rabi
+F_192,Uttar Pradesh,0.57,Leased,7,Alternate_Wetting_Drying,0.55,2022,Rabi
+F_193,Bihar,0.66,Leased,33,Conservation_Tillage,0.61,2023,Zaid
+F_194,Karnataka,1.13,Owned,6,Zero_Tillage,0.72,2021,Rabi
+F_195,Bihar,1.29,Owned,1,Cover_Cropping,0.97,2023,Kharif
+F_196,Bihar,0.68,Owned,15,Alternate_Wetting_Drying,0.69,2023,Kharif
+F_197,Rajasthan,0.39,Owned,14,Zero_Tillage,0.89,2023,Kharif
+F_198,Karnataka,2.52,Owned,22,Cover_Cropping,0.77,2023,Kharif
+F_199,Uttar Pradesh,0.68,Owned,30,Cover_Cropping,0.59,2022,Kharif
+F_200,Uttar Pradesh,0.74,Owned,32,Zero_Tillage,0.66,2021,Rabi
+F_201,Maharashtra,0.81,Mixed,10,Zero_Tillage,0.83,2023,Rabi
+F_202,Gujarat,1.39,Owned,34,Zero_Tillage,0.84,2024,Kharif
+F_203,Madhya Pradesh,0.24,Mixed,22,Biochar_Application,0.72,2024,Rabi
+F_204,Bihar,3.16,Owned,3,Conservation_Tillage,0.61,2021,Kharif
+F_205,Bihar,0.72,Owned,32,Zero_Tillage,0.86,2023,Zaid
+F_206,Uttar Pradesh,1.42,Owned,5,Alternate_Wetting_Drying,0.58,2020,Kharif
+F_207,Bihar,0.31,Owned,21,Alternate_Wetting_Drying,0.97,2022,Rabi
+F_208,Maharashtra,1.05,Owned,27,Alternate_Wetting_Drying,0.59,2022,Kharif
+F_209,Bihar,2.85,Owned,9,Alternate_Wetting_Drying,0.55,2021,Rabi
+F_210,Madhya Pradesh,2.6,Mixed,10,Zero_Tillage,0.75,2024,Kharif
+F_211,Maharashtra,1.39,Owned,17,Cover_Cropping,0.76,2024,Rabi
+F_212,Rajasthan,0.46,Owned,31,Alternate_Wetting_Drying,0.75,2020,Kharif
+F_213,Uttar Pradesh,2.03,Owned,8,Alternate_Wetting_Drying,0.72,2021,Zaid
+F_214,Karnataka,0.19,Owned,23,Alternate_Wetting_Drying,1.0,2021,Rabi
+F_215,Maharashtra,0.44,Owned,16,Conservation_Tillage,0.74,2024,Rabi
+F_216,Maharashtra,0.88,Owned,4,Biochar_Application,0.74,2022,Rabi
+F_217,Bihar,0.21,Mixed,25,Cover_Cropping,0.71,2023,Zaid
+F_218,Bihar,0.62,Leased,29,Alternate_Wetting_Drying,0.53,2024,Kharif
+F_219,Tamil Nadu,1.58,Leased,20,Conservation_Tillage,0.8,2023,Kharif
+F_220,Uttar Pradesh,0.53,Owned,6,Conservation_Tillage,0.61,2020,Kharif
+F_221,Uttar Pradesh,1.63,Owned,6,Zero_Tillage,0.82,2020,Kharif
+F_222,Madhya Pradesh,3.69,Mixed,15,Conservation_Tillage,0.53,2021,Rabi
+F_223,Maharashtra,1.22,Owned,18,Biochar_Application,0.99,2021,Zaid
+F_224,Gujarat,1.61,Owned,19,Zero_Tillage,0.73,2023,Zaid
+F_225,Uttar Pradesh,2.08,Owned,9,Biochar_Application,0.95,2020,Rabi
+F_226,Tamil Nadu,0.67,Leased,18,Zero_Tillage,0.74,2021,Rabi
+F_227,Bihar,1.58,Owned,11,Zero_Tillage,0.53,2021,Rabi
+F_228,Rajasthan,0.65,Leased,24,Zero_Tillage,0.91,2020,Zaid
+F_229,Maharashtra,1.16,Leased,28,Cover_Cropping,0.82,2020,Kharif
+F_230,Bihar,1.75,Owned,23,Biochar_Application,0.89,2020,Rabi
+F_231,Bihar,0.47,Mixed,1,Cover_Cropping,0.71,2022,Rabi
+F_232,Uttar Pradesh,0.1,Owned,34,Zero_Tillage,0.82,2022,Kharif
+F_233,Gujarat,0.44,Owned,1,Zero_Tillage,0.93,2022,Kharif
+F_234,Rajasthan,1.92,Owned,34,Conservation_Tillage,0.82,2022,Zaid
+F_235,Tamil Nadu,0.39,Mixed,2,Conservation_Tillage,0.67,2023,Zaid
+F_236,Karnataka,1.85,Owned,18,Biochar_Application,0.83,2024,Zaid
+F_237,Madhya Pradesh,0.44,Owned,4,Zero_Tillage,0.84,2022,Rabi
+F_238,Maharashtra,0.79,Owned,4,Conservation_Tillage,0.98,2023,Kharif
+F_239,Bihar,0.92,Owned,24,Biochar_Application,0.69,2023,Kharif
+F_240,Bihar,0.39,Owned,25,Cover_Cropping,0.71,2023,Rabi
+F_241,Karnataka,0.8,Owned,5,Zero_Tillage,0.91,2020,Rabi
+F_242,Karnataka,0.22,Owned,34,Conservation_Tillage,0.75,2024,Rabi
+F_243,Uttar Pradesh,0.71,Mixed,11,Cover_Cropping,0.87,2020,Rabi
+F_244,Madhya Pradesh,0.87,Owned,11,Zero_Tillage,0.73,2022,Kharif
+F_245,Rajasthan,0.1,Leased,11,Alternate_Wetting_Drying,0.61,2023,Rabi
+F_246,Karnataka,0.43,Owned,16,Cover_Cropping,0.87,2022,Kharif
+F_247,Rajasthan,1.14,Leased,7,Zero_Tillage,0.57,2021,Kharif
+F_248,Uttar Pradesh,0.35,Owned,15,Alternate_Wetting_Drying,0.6,2024,Kharif
+F_249,Uttar Pradesh,1.27,Owned,8,Cover_Cropping,0.81,2020,Kharif
+F_250,Uttar Pradesh,1.36,Mixed,2,Conservation_Tillage,0.87,2021,Rabi
